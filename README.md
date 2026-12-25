@@ -22,3 +22,13 @@ GitHub Pages may require a public repository or an eligible GitHub plan for priv
 
 ## Current limitations
 Scores are stored locally and are not a global or tamper-resistant leaderboard. The game is not yet connected to Solana and does not handle money or rewards. Never enter a seed phrase, private key, password, or wallet recovery code into this project.
+
+
+## Development roadmap
+1. **Game polish:** clear puzzle wording, reliable answer checking, one hint per level, and mobile usability.
+2. **Player profiles:** optional sign-in and server-side progress storage.
+3. **Leaderboard:** server-validated scores, anti-cheat checks, and fair ranking rules.
+4. **Solana integration:** optional wallet connection for identity only at first; never request seed phrases or private keys.
+5. **Project sustainability:** transparent sponsorship or optional cosmetic purchases, with clear terms. No deposits or promised token rewards in the prototype.
+
+Build in this order. Do not add payments, token rewards, or wallet transactions until the game, privacy, security, and legal requirements have been reviewed.

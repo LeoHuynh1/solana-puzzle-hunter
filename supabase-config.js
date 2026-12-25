@@ -1,5 +1,6 @@
-// Public browser configuration only. Never put a service_role or secret key here.
+// Supabase browser configuration. The publishable key is designed for public clients.
+// Never place a secret or service_role key in this file.
 window.SPH_SUPABASE_CONFIG = {
-  url: "YOUR_SUPABASE_PROJECT_URL",
-  anonKey: "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY"
+  url: "https://lakkzkabrdgargutjfau.supabase.co",
+  anonKey: "sb_publishable_ONHKxXp-f2fVgB44_EqgcA_XchFr_aw"
 };

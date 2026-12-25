@@ -1,34 +1,24 @@
 # SOLANA PUZZLE HUNTER
 
-A responsive browser puzzle game inspired by the Solana ecosystem.
+Live website: https://leohuynh1.github.io/solana-puzzle-hunter/
 
-## Prototype features
-- Three short puzzle levels
-- Answer checking, hints, score, and level progression
-- Progress saved locally in the browser
-- Responsive mobile and desktop layout
-- No wallet connection, deposits, tokens, payments, or prize claims
+## Features
+- Five puzzle levels, hints, scoring and local progress.
+- Optional email magic-link sign-in through Supabase.
+- Shared global leaderboard backed by Supabase.
+- Local play remains available before backend configuration.
+- No wallet connection, deposits, tokens, payments, or prize claims.
 
-## Run
-Open `index.html` in a modern browser. No build step or package installation is required.
+## Supabase setup required to activate online accounts
+1. In Supabase Project Settings / API (or Connect), copy the Project URL and the publishable key (or legacy anon public key).
+2. Edit supabase-config.js and replace both placeholders. These values are intended for browser use. Never use a secret or service_role key.
+3. In Supabase SQL Editor, run the complete contents of supabase-schema.sql.
+4. In Supabase Authentication URL Configuration, add https://leohuynh1.github.io as an allowed redirect URL and set the site URL appropriately.
+5. Configure email delivery if the default test email limit is insufficient.
+6. Commit the updated config to main; GitHub Pages deploys automatically.
 
-## GitHub Pages
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow at `.github/workflows/pages.yml` deploys the static site on pushes to `main`.
-4. Expected URL: https://leohuynh1.github.io/solana-puzzle-hunter/
+## Security limitation
+The first online leaderboard is community-submitted, not cheat-proof: the browser submits score totals. Do not use it for prizes, payments, token rewards, or valuable competitions. A trusted server-side scoring endpoint and rate limiting must be added first.
 
-GitHub Pages may require a public repository or an eligible GitHub plan for private-repository publishing.
-
-## Current limitations
-Scores are stored locally and are not a global or tamper-resistant leaderboard. The game is not yet connected to Solana and does not handle money or rewards. Never enter a seed phrase, private key, password, or wallet recovery code into this project.
-
-
-## Development roadmap
-1. **Game polish:** clear puzzle wording, reliable answer checking, one hint per level, and mobile usability.
-2. **Player profiles:** optional sign-in and server-side progress storage.
-3. **Leaderboard:** server-validated scores, anti-cheat checks, and fair ranking rules.
-4. **Solana integration:** optional wallet connection for identity only at first; never request seed phrases or private keys.
-5. **Project sustainability:** transparent sponsorship or optional cosmetic purchases, with clear terms. No deposits or promised token rewards in the prototype.
-
-Build in this order. Do not add payments, token rewards, or wallet transactions until the game, privacy, security, and legal requirements have been reviewed.
+## Privacy
+The leaderboard publicly displays player-chosen nicknames and scores. Never ask players for seed phrases, private keys, passwords, or wallet recovery codes.
